@@ -1,0 +1,35 @@
+{
+  "model_type": "RandomForestClassifier",
+  "num_classes": 5,
+  "classes": {
+    "0": "SAFE",
+    "1": "VOICE_DISTRESS",
+    "2": "HIGH_HEART_RATE",
+    "3": "GEOFENCE_BREACH",
+    "4": "CRITICAL_EMERGENCY"
+  },
+  "features": [
+    "profile",
+    "heart_rate",
+    "voice_status",
+    "geofence_status"
+  ],
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1_score": 1.0,
+  "evaluation_dataset": "synthetic",
+  "test_samples": 1200,
+  "voice_alert_trigger": "VOICE_DISTRESS",
+  "voice_keywords": [
+    "help me",
+    "distress",
+    "scream",
+    "bachao",
+    "emergency",
+    "panic"
+  ]
+}
