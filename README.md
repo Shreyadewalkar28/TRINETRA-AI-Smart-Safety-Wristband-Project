@@ -66,15 +66,15 @@ TrinetraAI aims to address this problem using IoT, GPS tracking, sensor-based mo
 
 A synthetic dataset containing **8,000 samples** was created for training and evaluating the Machine Learning model.
 
-Dataset details:
+### Dataset Details
 
-| Parameter     |        Details         |
-|---            |                        |
-| Total Samples | 8,000                  |
-| Training Data | 6,400 (80%)            |
-| Testing Data  |1,600 (20%)             |
-| Data Type     |Synthetic Dataset       |
-| Algorithm     |Random Forest Classifier|
+| Parameter | Details |
+|---|---|
+| Total Samples | 8,000 |
+| Training Data | 6,400 (80%) |
+| Testing Data | 1,600 (20%) |
+| Data Type | Synthetic Dataset |
+| Algorithm | Random Forest Classifier |
 
 Input features include:
 
@@ -93,7 +93,7 @@ Target classes:
 
 ---
 
-<h2 id="tools-technologies">🛠️ Tools & Technologies</h2>
+<h2 id="tools-technologies"> Tools & Technologies</h2>
 
 ### Programming Languages
 - Python
@@ -138,24 +138,25 @@ Target classes:
 <h2 id="hardware-components"> Hardware Components</h2>
 
 The wristband prototype is developed using the following components:
+### Hardware Components
 
- Component with Purpose
-
- ESP32-WROOM-32 - Main processing unit 
- MAX30102 - Heart rate and pulse monitoring 
- INMP441 - Digital microphone for audio input 
- NEO-6M GPS - Location tracking 
- SOS Push Button | Manual emergency activation 
- OLED Display - Displaying device information 
- TP4056 Module - Battery charging 
- 3.7V Li-ion Battery - Power supply 
- ON/OFF Switch- Power control 
+| Component | Purpose |
+|---|---|
+| ESP32-WROOM-32 | Main processing unit |
+| MAX30102 | Heart rate and pulse monitoring |
+| INMP441 | Digital microphone for audio input |
+| NEO-6M GPS | Real-time location tracking |
+| SOS Push Button | Manual emergency activation |
+| OLED Display | Displaying device information |
+| TP4056 Module | Battery charging |
+| 3.7V Li-ion Battery | Power supply |
+| ON/OFF Switch | Power control |
 
 ### Hardware Prototype
-![Hardware Prototype](Images/Hardware-Prototype.png)
+![Hardware Prototype](Images/Hardware%20Prototype.png)
 
 ### Hardware Setup
-![Hardware Setup](Images/Hardware-Setup.png)
+![Hardware Setup](Images/Hardware%20Setup.png)
 
 ---
 
@@ -184,12 +185,11 @@ The overall system consists of three major layers:
 `
 
 ### System Architecture Diagram
-![System Architecture](Images/System-Architecture.png)
-
+![System Architecture](Images/System%20Architecture.png)
 ---
 
 ### Flow Diagram
-![Flow Diagram](Images/Flow-Diagram.png)
+![Flow Diagram](Images/Flow%20Diagram.png)
 
 ---
 
@@ -220,7 +220,7 @@ The Guardian Dashboard is a web application that allows guardians to monitor the
 - Alert history and status tracking.
 
 ### Dashboard Preview
-![Guardian Dashboard](Images/Guardian-Dashboard.png)
+![Guardian Dashboard](Images/Guardian%20Dashboard.png)
 
 ---
 
@@ -237,7 +237,7 @@ The Police Portal is a separate connected web application designed to provide po
 
 ### Police Portal Preview
 
-![Police Portal](Images/Police-Portal.png)
+![Police Portal](Images/Police%20Portal.png)
 
 ---
 
@@ -245,17 +245,17 @@ The Police Portal is a separate connected web application designed to provide po
 
 A Random Forest Classifier is implemented to classify different safety conditions.
 
-### Model Configuration
 
- Parameter with Values
+### Model Parameters
 
- Algorithm - Random Forest Classifier
- Number of Estimators - 100 
- Maximum Depth - 10 
- Training Samples - 6,400 
- Testing Samples - 1,600 
- Train-Test Split - 80:20 
-
+| Parameter | Value |
+|---|---|
+| Algorithm | Random Forest Classifier |
+| Number of Estimators | 100 |
+| Maximum Depth | 10 |
+| Training Samples | 6,400 |
+| Testing Samples | 1,600 |
+| Train-Test Split | 80:20 |
 ### Model Output Classes
 
 1. SAFE
@@ -271,7 +271,7 @@ A Random Forest Classifier is implemented to classify different safety condition
 - `train.py` – Model training script.
 
 ### Model Evaluation
-![Model Evaluation](Images/Model-Evaluation.png)
+![Model Evaluation](Images/Model%20Evaluation.png)
 
 ---
 
@@ -279,11 +279,14 @@ A Random Forest Classifier is implemented to classify different safety condition
 
 The Random Forest model was evaluated using the synthetic testing dataset.
 
- Evaluation Metric with Scores
- Accuracy - 86.67% 
- Weighted Precision - 90.00% 
- Weighted Recall - 86.67% 
- Weighted F1-Score -84.29% 
+### Model Evaluation Results
+
+| Evaluation Metric | Score |
+|---|---:|
+| Accuracy | 86.67% |
+| Weighted Precision | 90.00% |
+| Weighted Recall | 86.67% |
+| Weighted F1-Score | 84.29% |
 
 These results represent the Machine Learning model's performance on the synthetic test dataset and do not indicate the overall accuracy of the physical hardware system.
 The project integrates wearable hardware, Machine Learning, backend services, and two web-based monitoring applications into one safety monitoring solution.
@@ -291,7 +294,7 @@ The project integrates wearable hardware, Machine Learning, backend services, an
 ---
 
 <h2 id="how-to-run"> How to Run This Project</h2>
-### Prerequisites
+ Prerequisites
 
 - Python
 - Node.js and npm
